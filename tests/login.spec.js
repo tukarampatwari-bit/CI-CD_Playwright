@@ -123,8 +123,8 @@ test.describe('Login Functionality @smoke @regression', () => {
     expect(title).toBeTruthy();
     expect(title.toLowerCase()).toContain('login');
   });
-
-  test('TC007: Should verify login container is visible @smoke', async ({
+    
+  test('TC007: Should verify login container is visibleses @smoke', async ({
     loginPage,
   }) => {
     logger.info('TC007: Verifying login container visibility');
